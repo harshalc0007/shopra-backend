@@ -23,20 +23,20 @@ public class UserDataLoader implements CommandLineRunner {
 
   @Override
   public void run(String... args) {
-    if (userRepository.existsByEmailIgnoreCase("anshuman@gmail.com")) {
+    if (userRepository.existsByEmailIgnoreCase("harshal@gmail.com")) {
       log.info("UserDataLoader: seed user already exists, skipping");
       return;
     }
 
     log.info("UserDataLoader: seeding default user");
     User user = new User();
-    user.setName("Anshumansingh");
-    user.setEmail("anshuman@gmail.com");
-    user.setPassword(passwordEncoder.encode("Testuser@95"));
+    user.setName("HarshalChaudhari");
+    user.setEmail("harshal@gmail.com");
+    user.setPassword(passwordEncoder.encode("Test@1234"));
     user.setRole(Role.CUSTOMER);
     user.setEnabled(true);
 
     userRepository.save(user);
-    log.info("UserDataLoader: default user seeded successfully email=anshuman@gmail.com");
+    log.info("UserDataLoader: default user seeded successfully email=harshal@gmail.com");
   }
 }
