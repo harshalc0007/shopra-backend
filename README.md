@@ -1,4 +1,4 @@
-# Shopora E-Commerce Platform - Backend Services
+# Shopra E-Commerce Platform - Backend Services
 
 ASCEND Case Study: Frontend (Angular/React) + Node/Java backend.
 Implemented as **Spring Boot** microservices (one per bounded context) behind an API Gateway, wired to the React (`shopora`) frontend.
