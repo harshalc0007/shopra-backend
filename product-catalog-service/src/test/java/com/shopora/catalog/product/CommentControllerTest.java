@@ -17,6 +17,10 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import com.shopora.catalog.common.ApiExceptionHandler;
 import java.time.LocalDate;
 import java.util.Optional;
+
+import com.shopora.catalog.controller.CommentController;
+import com.shopora.catalog.repository.CommentRepository;
+import com.shopora.catalog.repository.ProductRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

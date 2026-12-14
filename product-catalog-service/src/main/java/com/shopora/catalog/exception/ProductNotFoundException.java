@@ -1,4 +1,4 @@
-package com.shopora.catalog.product;
+package com.shopora.catalog.exception;
 
 public class ProductNotFoundException extends RuntimeException {
   public ProductNotFoundException(Long id) {
